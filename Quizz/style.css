@@ -1,0 +1,99 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-image:linear-gradient(to right,black,purple);
+    margin: 20px;
+    padding: 20px;
+    color: aquamarine;
+    font-weight:bold;
+}
+h1{
+    text-align: center;
+}
+#pergunta1{  
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+}
+button{
+    font-weight:bold;
+    height: 50px;
+    border-radius: 15px;
+}
+
+
+
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-image:linear-gradient(to right,black,purple);
+    margin: 20px;
+    padding: 20px;
+    color: aquamarine;
+    font-weight:bold;
+}
+h1{
+    text-align: center;
+}
+#pergunta2{  
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+}
+button{
+    font-weight:bold;
+    height: 50px;
+    border-radius: 15px;
+}
+
+
+
+
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-image:linear-gradient(to right,black,purple);
+    margin: 20px;
+    padding: 20px;
+    color: aquamarine;
+    font-weight:bold;
+}
+h1{
+    text-align: center;
+}
+#pergunta3{  
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+}
+button{
+    font-weight:bold;
+    height: 50px;
+    border-radius: 15px;
+}
+
+
+
+
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-image:linear-gradient(to right,black,purple);
+    margin: 20px;
+    padding: 20px;
+    color: aquamarine;
+    font-weight:bold;
+}
+h1{
+    text-align: center;
+}
+#pergunta4{  
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+}
+button{
+    font-weight:bold;
+    height: 50px;
+    border-radius: 15px;
+}
